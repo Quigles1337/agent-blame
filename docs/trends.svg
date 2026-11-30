@@ -5,19 +5,21 @@
 <text x="64" y="28" font-size="16" font-weight="600" fill="#0b0b0b">AI co-authorship on GitHub, by agent</text>
 <text x="64" y="48" font-size="12" fill="#52514e">Commits indexed by GitHub search whose message carries the agent's trailer, per calendar month (committer date). Log scale.</text>
 <line x1="64" x2="810" y1="402" y2="402" stroke="#e1e0d9" stroke-width="1"/>
-<text x="56" y="406" font-size="11" text-anchor="end" fill="#898781" font-variant-numeric="tabular-nums">10</text>
-<line x1="64" x2="810" y1="353.7" y2="353.7" stroke="#e1e0d9" stroke-width="1"/>
-<text x="56" y="357.7" font-size="11" text-anchor="end" fill="#898781" font-variant-numeric="tabular-nums">100</text>
-<line x1="64" x2="810" y1="305.4" y2="305.4" stroke="#e1e0d9" stroke-width="1"/>
-<text x="56" y="309.4" font-size="11" text-anchor="end" fill="#898781" font-variant-numeric="tabular-nums">1K</text>
-<line x1="64" x2="810" y1="257.1" y2="257.1" stroke="#e1e0d9" stroke-width="1"/>
-<text x="56" y="261.1" font-size="11" text-anchor="end" fill="#898781" font-variant-numeric="tabular-nums">10K</text>
-<line x1="64" x2="810" y1="208.9" y2="208.9" stroke="#e1e0d9" stroke-width="1"/>
-<text x="56" y="212.9" font-size="11" text-anchor="end" fill="#898781" font-variant-numeric="tabular-nums">100K</text>
-<line x1="64" x2="810" y1="160.6" y2="160.6" stroke="#e1e0d9" stroke-width="1"/>
-<text x="56" y="164.6" font-size="11" text-anchor="end" fill="#898781" font-variant-numeric="tabular-nums">1M</text>
-<line x1="64" x2="810" y1="112.3" y2="112.3" stroke="#e1e0d9" stroke-width="1"/>
-<text x="56" y="116.3" font-size="11" text-anchor="end" fill="#898781" font-variant-numeric="tabular-nums">10M</text>
+<text x="56" y="406" font-size="11" text-anchor="end" fill="#898781" font-variant-numeric="tabular-nums">1</text>
+<line x1="64" x2="810" y1="359.8" y2="359.8" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="363.8" font-size="11" text-anchor="end" fill="#898781" font-variant-numeric="tabular-nums">10</text>
+<line x1="64" x2="810" y1="317.5" y2="317.5" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="321.5" font-size="11" text-anchor="end" fill="#898781" font-variant-numeric="tabular-nums">100</text>
+<line x1="64" x2="810" y1="275.3" y2="275.3" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="279.3" font-size="11" text-anchor="end" fill="#898781" font-variant-numeric="tabular-nums">1K</text>
+<line x1="64" x2="810" y1="233" y2="233" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="237" font-size="11" text-anchor="end" fill="#898781" font-variant-numeric="tabular-nums">10K</text>
+<line x1="64" x2="810" y1="190.8" y2="190.8" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="194.8" font-size="11" text-anchor="end" fill="#898781" font-variant-numeric="tabular-nums">100K</text>
+<line x1="64" x2="810" y1="148.5" y2="148.5" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="152.5" font-size="11" text-anchor="end" fill="#898781" font-variant-numeric="tabular-nums">1M</text>
+<line x1="64" x2="810" y1="106.3" y2="106.3" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="110.3" font-size="11" text-anchor="end" fill="#898781" font-variant-numeric="tabular-nums">10M</text>
 <line x1="64" x2="810" y1="64" y2="64" stroke="#e1e0d9" stroke-width="1"/>
 <text x="56" y="68" font-size="11" text-anchor="end" fill="#898781" font-variant-numeric="tabular-nums">100M</text>
 <line x1="64" x2="810" y1="402" y2="402" stroke="#c3c2b7" stroke-width="1"/>
@@ -39,278 +41,276 @@
 <text x="722.2" y="420" font-size="11" text-anchor="middle" fill="#898781">Aug</text>
 <text x="766.1" y="420" font-size="11" text-anchor="middle" fill="#898781">Sep</text>
 <text x="810" y="420" font-size="11" text-anchor="middle" fill="#898781">Oct</text>
-<path d="M64 227.5 L107.9 189.5 L151.8 177.8 L195.6 175.4 L239.5 175.8 L283.4 164.3 L327.3 160.7 L371.2 153.8 L415.1 137 L458.9 134.2 L502.8 121 L546.7 124.5 L590.6 117.7 L634.5 116.1 L678.4 117 L722.2 114.5 L766.1 107.3 L810 105.9" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="64" cy="227.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2025-05: 41,058 (partial: search timed out)</title></circle>
-<circle cx="64" cy="227.5" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2025-05: 41,058 (partial: search timed out)</title></circle>
-<circle cx="107.9" cy="189.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2025-06: 252,061 (partial: search timed out)</title></circle>
-<circle cx="107.9" cy="189.5" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2025-06: 252,061 (partial: search timed out)</title></circle>
-<circle cx="151.8" cy="177.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2025-07: 439,133 (partial: search timed out)</title></circle>
-<circle cx="151.8" cy="177.8" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2025-07: 439,133 (partial: search timed out)</title></circle>
-<circle cx="195.6" cy="175.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2025-08: 492,558 (partial: search timed out)</title></circle>
-<circle cx="195.6" cy="175.4" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2025-08: 492,558 (partial: search timed out)</title></circle>
-<circle cx="239.5" cy="175.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2025-09: 483,326 (partial: search timed out)</title></circle>
-<circle cx="239.5" cy="175.8" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2025-09: 483,326 (partial: search timed out)</title></circle>
-<circle cx="283.4" cy="164.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2025-10: 836,993 (partial: search timed out)</title></circle>
-<circle cx="283.4" cy="164.3" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2025-10: 836,993 (partial: search timed out)</title></circle>
-<circle cx="327.3" cy="160.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2025-11: 993,235 (partial: search timed out)</title></circle>
-<circle cx="327.3" cy="160.7" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2025-11: 993,235 (partial: search timed out)</title></circle>
-<circle cx="371.2" cy="153.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2025-12: 1,378,456 (partial: search timed out)</title></circle>
-<circle cx="371.2" cy="153.8" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2025-12: 1,378,456 (partial: search timed out)</title></circle>
-<circle cx="415.1" cy="137" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-01: 3,074,976 (partial: search timed out)</title></circle>
-<circle cx="415.1" cy="137" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-01: 3,074,976 (partial: search timed out)</title></circle>
-<circle cx="458.9" cy="134.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-02: 3,516,111 (partial: search timed out)</title></circle>
-<circle cx="458.9" cy="134.2" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-02: 3,516,111 (partial: search timed out)</title></circle>
-<circle cx="502.8" cy="121" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-03: 6,596,338 (partial: search timed out)</title></circle>
-<circle cx="502.8" cy="121" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-03: 6,596,338 (partial: search timed out)</title></circle>
-<circle cx="546.7" cy="124.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-04: 5,596,036 (partial: search timed out)</title></circle>
-<circle cx="546.7" cy="124.5" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-04: 5,596,036 (partial: search timed out)</title></circle>
-<circle cx="590.6" cy="117.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-05: 7,725,836 (partial: search timed out)</title></circle>
-<circle cx="590.6" cy="117.7" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-05: 7,725,836 (partial: search timed out)</title></circle>
-<circle cx="634.5" cy="116.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-06: 8,319,281 (partial: search timed out)</title></circle>
-<circle cx="634.5" cy="116.1" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-06: 8,319,281 (partial: search timed out)</title></circle>
-<circle cx="678.4" cy="117" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-07: 7,978,880 (partial: search timed out)</title></circle>
-<circle cx="678.4" cy="117" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-07: 7,978,880 (partial: search timed out)</title></circle>
-<circle cx="722.2" cy="114.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-08: 8,983,260 (partial: search timed out)</title></circle>
-<circle cx="722.2" cy="114.5" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-08: 8,983,260 (partial: search timed out)</title></circle>
-<circle cx="766.1" cy="107.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-09: 12,689,982 (partial: search timed out)</title></circle>
-<circle cx="766.1" cy="107.3" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-09: 12,689,982 (partial: search timed out)</title></circle>
-<circle cx="810" cy="105.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-10: 13,579,633 (partial: search timed out)</title></circle>
-<circle cx="810" cy="105.9" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-10: 13,579,633 (partial: search timed out)</title></circle>
-<path d="M64 226.3 L107.9 225.7 L151.8 219.3 L195.6 217.4 L239.5 215 L283.4 207.3 L327.3 205.3 L371.2 206.1 L415.1 204.2 L458.9 191.8 L502.8 178.6 L546.7 167.1 L590.6 176 L634.5 187.1 L678.4 185.9 L722.2 186 L766.1 184 L810 171.2" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="64" cy="226.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2025-05: 43,563 (partial: search timed out)</title></circle>
-<circle cx="64" cy="226.3" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2025-05: 43,563 (partial: search timed out)</title></circle>
-<circle cx="107.9" cy="225.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2025-06: 44,891 (partial: search timed out)</title></circle>
-<circle cx="107.9" cy="225.7" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2025-06: 44,891 (partial: search timed out)</title></circle>
-<circle cx="151.8" cy="219.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2025-07: 60,728 (partial: search timed out)</title></circle>
-<circle cx="151.8" cy="219.3" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2025-07: 60,728 (partial: search timed out)</title></circle>
-<circle cx="195.6" cy="217.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2025-08: 66,531 (partial: search timed out)</title></circle>
-<circle cx="195.6" cy="217.4" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2025-08: 66,531 (partial: search timed out)</title></circle>
-<circle cx="239.5" cy="215" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2025-09: 74,675 (partial: search timed out)</title></circle>
-<circle cx="239.5" cy="215" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2025-09: 74,675 (partial: search timed out)</title></circle>
-<circle cx="283.4" cy="207.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2025-10: 107,546 (partial: search timed out)</title></circle>
-<circle cx="283.4" cy="207.3" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2025-10: 107,546 (partial: search timed out)</title></circle>
-<circle cx="327.3" cy="205.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2025-11: 118,354 (partial: search timed out)</title></circle>
-<circle cx="327.3" cy="205.3" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2025-11: 118,354 (partial: search timed out)</title></circle>
-<circle cx="371.2" cy="206.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2025-12: 114,132 (partial: search timed out)</title></circle>
-<circle cx="371.2" cy="206.1" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2025-12: 114,132 (partial: search timed out)</title></circle>
-<circle cx="415.1" cy="204.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-01: 125,077 (partial: search timed out)</title></circle>
-<circle cx="415.1" cy="204.2" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-01: 125,077 (partial: search timed out)</title></circle>
-<circle cx="458.9" cy="191.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-02: 225,362 (partial: search timed out)</title></circle>
-<circle cx="458.9" cy="191.8" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-02: 225,362 (partial: search timed out)</title></circle>
-<circle cx="502.8" cy="178.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-03: 422,990 (partial: search timed out)</title></circle>
-<circle cx="502.8" cy="178.6" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-03: 422,990 (partial: search timed out)</title></circle>
-<circle cx="546.7" cy="167.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-04: 732,018 (partial: search timed out)</title></circle>
-<circle cx="546.7" cy="167.1" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-04: 732,018 (partial: search timed out)</title></circle>
-<circle cx="590.6" cy="176" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-05: 479,246 (partial: search timed out)</title></circle>
-<circle cx="590.6" cy="176" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-05: 479,246 (partial: search timed out)</title></circle>
-<circle cx="634.5" cy="187.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-06: 282,506 (partial: search timed out)</title></circle>
-<circle cx="634.5" cy="187.1" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-06: 282,506 (partial: search timed out)</title></circle>
-<circle cx="678.4" cy="185.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-07: 299,331 (partial: search timed out)</title></circle>
-<circle cx="678.4" cy="185.9" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-07: 299,331 (partial: search timed out)</title></circle>
-<circle cx="722.2" cy="186" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-08: 297,161 (partial: search timed out)</title></circle>
-<circle cx="722.2" cy="186" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-08: 297,161 (partial: search timed out)</title></circle>
-<circle cx="766.1" cy="184" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-09: 326,429 (partial: search timed out)</title></circle>
-<circle cx="766.1" cy="184" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-09: 326,429 (partial: search timed out)</title></circle>
-<circle cx="810" cy="171.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-10: 600,973 (partial: search timed out)</title></circle>
-<circle cx="810" cy="171.2" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-10: 600,973 (partial: search timed out)</title></circle>
-<path d="M64 387.5 L107.9 390.9 L151.8 375.7 L195.6 370.5 L239.5 295.7 L283.4 274.8 L327.3 301.3 L371.2 307.6 L415.1 276.9 L458.9 234.5 L502.8 216.9 L546.7 214.2 L590.6 210 L634.5 203 L678.4 211.9 L722.2 222.6 L766.1 204.9 L810 184.2" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="64" cy="387.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2025-05: 20 (partial: search timed out)</title></circle>
-<circle cx="64" cy="387.5" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2025-05: 20 (partial: search timed out)</title></circle>
-<circle cx="107.9" cy="390.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2025-06: 17 (partial: search timed out)</title></circle>
-<circle cx="107.9" cy="390.9" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2025-06: 17 (partial: search timed out)</title></circle>
-<circle cx="151.8" cy="375.7" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2025-07: 35</title></circle>
-<circle cx="195.6" cy="370.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2025-08: 45 (partial: search timed out)</title></circle>
-<circle cx="195.6" cy="370.5" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2025-08: 45 (partial: search timed out)</title></circle>
-<circle cx="239.5" cy="295.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2025-09: 1,589 (partial: search timed out)</title></circle>
-<circle cx="239.5" cy="295.7" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2025-09: 1,589 (partial: search timed out)</title></circle>
-<circle cx="283.4" cy="274.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2025-10: 4,304 (partial: search timed out)</title></circle>
-<circle cx="283.4" cy="274.8" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2025-10: 4,304 (partial: search timed out)</title></circle>
-<circle cx="327.3" cy="301.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2025-11: 1,219 (partial: search timed out)</title></circle>
-<circle cx="327.3" cy="301.3" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2025-11: 1,219 (partial: search timed out)</title></circle>
-<circle cx="371.2" cy="307.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2025-12: 901 (partial: search timed out)</title></circle>
-<circle cx="371.2" cy="307.6" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2025-12: 901 (partial: search timed out)</title></circle>
-<circle cx="415.1" cy="276.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-01: 3,894 (partial: search timed out)</title></circle>
-<circle cx="415.1" cy="276.9" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-01: 3,894 (partial: search timed out)</title></circle>
-<circle cx="458.9" cy="234.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-02: 29,408 (partial: search timed out)</title></circle>
-<circle cx="458.9" cy="234.5" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-02: 29,408 (partial: search timed out)</title></circle>
-<circle cx="502.8" cy="216.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-03: 68,022 (partial: search timed out)</title></circle>
-<circle cx="502.8" cy="216.9" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-03: 68,022 (partial: search timed out)</title></circle>
-<circle cx="546.7" cy="214.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-04: 77,411 (partial: search timed out)</title></circle>
-<circle cx="546.7" cy="214.2" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-04: 77,411 (partial: search timed out)</title></circle>
-<circle cx="590.6" cy="210" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-05: 94,869 (partial: search timed out)</title></circle>
-<circle cx="590.6" cy="210" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-05: 94,869 (partial: search timed out)</title></circle>
-<circle cx="634.5" cy="203" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-06: 132,491 (partial: search timed out)</title></circle>
-<circle cx="634.5" cy="203" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-06: 132,491 (partial: search timed out)</title></circle>
-<circle cx="678.4" cy="211.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-07: 86,357 (partial: search timed out)</title></circle>
-<circle cx="678.4" cy="211.9" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-07: 86,357 (partial: search timed out)</title></circle>
-<circle cx="722.2" cy="222.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-08: 51,987 (partial: search timed out)</title></circle>
-<circle cx="722.2" cy="222.6" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-08: 51,987 (partial: search timed out)</title></circle>
-<circle cx="766.1" cy="204.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-09: 120,669 (partial: search timed out)</title></circle>
-<circle cx="766.1" cy="204.9" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-09: 120,669 (partial: search timed out)</title></circle>
-<circle cx="810" cy="184.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-10: 323,495 (partial: search timed out)</title></circle>
-<circle cx="810" cy="184.2" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-10: 323,495 (partial: search timed out)</title></circle>
-<path d="M64 336.8 L107.9 256.3 L151.8 251.8 L195.6 254.2 L239.5 262 L283.4 256.4 L327.3 260.1 L371.2 258.5 L415.1 235.7 L458.9 173.1 L502.8 241.4 L546.7 239.5 L590.6 163.5 L634.5 160.4 L678.4 155.1 L722.2 158.9 L766.1 162 L810 159.3" fill="none" stroke="#eda100" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="64" cy="336.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2025-05: 224 (partial: search timed out)</title></circle>
-<circle cx="64" cy="336.8" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2025-05: 224 (partial: search timed out)</title></circle>
-<circle cx="107.9" cy="256.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2025-06: 10,429 (partial: search timed out)</title></circle>
-<circle cx="107.9" cy="256.3" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2025-06: 10,429 (partial: search timed out)</title></circle>
-<circle cx="151.8" cy="251.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2025-07: 12,880 (partial: search timed out)</title></circle>
-<circle cx="151.8" cy="251.8" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2025-07: 12,880 (partial: search timed out)</title></circle>
-<circle cx="195.6" cy="254.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2025-08: 11,512 (partial: search timed out)</title></circle>
-<circle cx="195.6" cy="254.2" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2025-08: 11,512 (partial: search timed out)</title></circle>
-<circle cx="239.5" cy="262" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2025-09: 7,916 (partial: search timed out)</title></circle>
-<circle cx="239.5" cy="262" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2025-09: 7,916 (partial: search timed out)</title></circle>
-<circle cx="283.4" cy="256.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2025-10: 10,385 (partial: search timed out)</title></circle>
-<circle cx="283.4" cy="256.4" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2025-10: 10,385 (partial: search timed out)</title></circle>
-<circle cx="327.3" cy="260.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2025-11: 8,684 (partial: search timed out)</title></circle>
-<circle cx="327.3" cy="260.1" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2025-11: 8,684 (partial: search timed out)</title></circle>
-<circle cx="371.2" cy="258.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2025-12: 9,383 (partial: search timed out)</title></circle>
-<circle cx="371.2" cy="258.5" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2025-12: 9,383 (partial: search timed out)</title></circle>
-<circle cx="415.1" cy="235.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-01: 27,856 (partial: search timed out)</title></circle>
-<circle cx="415.1" cy="235.7" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-01: 27,856 (partial: search timed out)</title></circle>
-<circle cx="458.9" cy="173.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-02: 551,455 (partial: search timed out)</title></circle>
-<circle cx="458.9" cy="173.1" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-02: 551,455 (partial: search timed out)</title></circle>
-<circle cx="502.8" cy="241.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-03: 21,152 (partial: search timed out)</title></circle>
-<circle cx="502.8" cy="241.4" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-03: 21,152 (partial: search timed out)</title></circle>
-<circle cx="546.7" cy="239.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-04: 23,217 (partial: search timed out)</title></circle>
-<circle cx="546.7" cy="239.5" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-04: 23,217 (partial: search timed out)</title></circle>
-<circle cx="590.6" cy="163.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-05: 867,671 (partial: search timed out)</title></circle>
-<circle cx="590.6" cy="163.5" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-05: 867,671 (partial: search timed out)</title></circle>
-<circle cx="634.5" cy="160.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-06: 1,009,574 (partial: search timed out)</title></circle>
-<circle cx="634.5" cy="160.4" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-06: 1,009,574 (partial: search timed out)</title></circle>
-<circle cx="678.4" cy="155.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-07: 1,298,715 (partial: search timed out)</title></circle>
-<circle cx="678.4" cy="155.1" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-07: 1,298,715 (partial: search timed out)</title></circle>
-<circle cx="722.2" cy="158.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-08: 1,085,214 (partial: search timed out)</title></circle>
-<circle cx="722.2" cy="158.9" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-08: 1,085,214 (partial: search timed out)</title></circle>
-<circle cx="766.1" cy="162" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-09: 936,172 (partial: search timed out)</title></circle>
-<circle cx="766.1" cy="162" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-09: 936,172 (partial: search timed out)</title></circle>
-<circle cx="810" cy="159.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-10: 1,060,940 (partial: search timed out)</title></circle>
-<circle cx="810" cy="159.3" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-10: 1,060,940 (partial: search timed out)</title></circle>
-<path d="M64 268.9 L107.9 267 L151.8 248.1 L195.6 246 L239.5 250.9 L283.4 250 L327.3 245.7 L371.2 252.2 L415.1 251.2 L458.9 250.1 L502.8 242.3 L546.7 238.4 L590.6 234.6 L634.5 238.5 L678.4 235.6 L722.2 234.4 L766.1 231.7 L810 225.4" fill="none" stroke="#e87ba4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="64" cy="268.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2025-05: 5,704 (partial: search timed out)</title></circle>
-<circle cx="64" cy="268.9" r="3" fill="none" stroke="#e87ba4" stroke-width="2"><title>Aider, 2025-05: 5,704 (partial: search timed out)</title></circle>
-<circle cx="107.9" cy="267" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2025-06: 6,236</title></circle>
-<circle cx="151.8" cy="248.1" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2025-07: 15,392</title></circle>
-<circle cx="195.6" cy="246" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2025-08: 16,981</title></circle>
-<circle cx="239.5" cy="250.9" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2025-09: 13,487</title></circle>
-<circle cx="283.4" cy="250" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2025-10: 14,056</title></circle>
-<circle cx="327.3" cy="245.7" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2025-11: 17,235</title></circle>
-<circle cx="371.2" cy="252.2" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2025-12: 12,651</title></circle>
-<circle cx="415.1" cy="251.2" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-01: 13,288</title></circle>
-<circle cx="458.9" cy="250.1" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-02: 13,986</title></circle>
-<circle cx="502.8" cy="242.3" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-03: 20,293</title></circle>
-<circle cx="546.7" cy="238.4" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-04: 24,394</title></circle>
-<circle cx="590.6" cy="234.6" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-05: 29,361</title></circle>
-<circle cx="634.5" cy="238.5" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-06: 24,339</title></circle>
-<circle cx="678.4" cy="235.6" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-07: 27,939</title></circle>
-<circle cx="722.2" cy="234.4" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-08: 29,554</title></circle>
-<circle cx="766.1" cy="231.7" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-09: 33,704</title></circle>
-<circle cx="810" cy="225.4" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-10: 45,355</title></circle>
-<path d="M64 320.9 L107.9 353.3 L151.8 313.1 L195.6 343.7 L239.5 348.9 L283.4 352.1 L327.3 353.3 L371.2 352.5 L415.1 349.5 L458.9 285.8 L502.8 281.9 L546.7 283.8 L590.6 303.9 L634.5 313.9 L678.4 307.7 L722.2 308 L766.1 304.2 L810 309.6" fill="none" stroke="#008300" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="64" cy="320.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2025-05: 479 (partial: search timed out)</title></circle>
-<circle cx="64" cy="320.9" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2025-05: 479 (partial: search timed out)</title></circle>
-<circle cx="107.9" cy="353.3" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2025-06: 102</title></circle>
-<circle cx="151.8" cy="313.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2025-07: 693 (partial: search timed out)</title></circle>
-<circle cx="151.8" cy="313.1" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2025-07: 693 (partial: search timed out)</title></circle>
-<circle cx="195.6" cy="343.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2025-08: 161 (partial: search timed out)</title></circle>
-<circle cx="195.6" cy="343.7" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2025-08: 161 (partial: search timed out)</title></circle>
-<circle cx="239.5" cy="348.9" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2025-09: 126</title></circle>
-<circle cx="283.4" cy="352.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2025-10: 108 (partial: search timed out)</title></circle>
-<circle cx="283.4" cy="352.1" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2025-10: 108 (partial: search timed out)</title></circle>
-<circle cx="327.3" cy="353.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2025-11: 102 (partial: search timed out)</title></circle>
-<circle cx="327.3" cy="353.3" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2025-11: 102 (partial: search timed out)</title></circle>
-<circle cx="371.2" cy="352.5" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2025-12: 106</title></circle>
-<circle cx="415.1" cy="349.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-01: 122 (partial: search timed out)</title></circle>
-<circle cx="415.1" cy="349.5" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-01: 122 (partial: search timed out)</title></circle>
-<circle cx="458.9" cy="285.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-02: 2,550 (partial: search timed out)</title></circle>
-<circle cx="458.9" cy="285.8" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-02: 2,550 (partial: search timed out)</title></circle>
-<circle cx="502.8" cy="281.9" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-03: 3,073</title></circle>
-<circle cx="546.7" cy="283.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-04: 2,811 (partial: search timed out)</title></circle>
-<circle cx="546.7" cy="283.8" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-04: 2,811 (partial: search timed out)</title></circle>
-<circle cx="590.6" cy="303.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-05: 1,076 (partial: search timed out)</title></circle>
-<circle cx="590.6" cy="303.9" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-05: 1,076 (partial: search timed out)</title></circle>
-<circle cx="634.5" cy="313.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-06: 669 (partial: search timed out)</title></circle>
-<circle cx="634.5" cy="313.9" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-06: 669 (partial: search timed out)</title></circle>
-<circle cx="678.4" cy="307.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-07: 899 (partial: search timed out)</title></circle>
-<circle cx="678.4" cy="307.7" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-07: 899 (partial: search timed out)</title></circle>
-<circle cx="722.2" cy="308" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-08: 885 (partial: search timed out)</title></circle>
-<circle cx="722.2" cy="308" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-08: 885 (partial: search timed out)</title></circle>
-<circle cx="766.1" cy="304.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-09: 1,059 (partial: search timed out)</title></circle>
-<circle cx="766.1" cy="304.2" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-09: 1,059 (partial: search timed out)</title></circle>
-<circle cx="810" cy="309.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-10: 821 (partial: search timed out)</title></circle>
-<circle cx="810" cy="309.6" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-10: 821 (partial: search timed out)</title></circle>
-<path d="M64 322.2 L107.9 270.7 L151.8 245.3 L195.6 233.5 L239.5 234.2 L283.4 232.2 L327.3 233.2 L371.2 233.7 L415.1 236.9 L458.9 238.4 L502.8 236.2 L546.7 242.1 L590.6 242.8 L634.5 254.9 L678.4 268.6 L722.2 297.8 L766.1 304.8 L810 304.8" fill="none" stroke="#6250d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="64" cy="322.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2025-05: 450 (partial: search timed out)</title></circle>
-<circle cx="64" cy="322.2" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2025-05: 450 (partial: search timed out)</title></circle>
-<circle cx="107.9" cy="270.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2025-06: 5,247 (partial: search timed out)</title></circle>
-<circle cx="107.9" cy="270.7" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2025-06: 5,247 (partial: search timed out)</title></circle>
-<circle cx="151.8" cy="245.3" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2025-07: 17,569</title></circle>
-<circle cx="195.6" cy="233.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2025-08: 30,872 (partial: search timed out)</title></circle>
-<circle cx="195.6" cy="233.5" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2025-08: 30,872 (partial: search timed out)</title></circle>
-<circle cx="239.5" cy="234.2" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2025-09: 29,908</title></circle>
-<circle cx="283.4" cy="232.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2025-10: 32,802 (partial: search timed out)</title></circle>
-<circle cx="283.4" cy="232.2" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2025-10: 32,802 (partial: search timed out)</title></circle>
-<circle cx="327.3" cy="233.2" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2025-11: 31,393</title></circle>
-<circle cx="371.2" cy="233.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2025-12: 30,512 (partial: search timed out)</title></circle>
-<circle cx="371.2" cy="233.7" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2025-12: 30,512 (partial: search timed out)</title></circle>
-<circle cx="415.1" cy="236.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-01: 26,217 (partial: search timed out)</title></circle>
-<circle cx="415.1" cy="236.9" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2026-01: 26,217 (partial: search timed out)</title></circle>
-<circle cx="458.9" cy="238.4" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-02: 24,393</title></circle>
-<circle cx="502.8" cy="236.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-03: 27,105 (partial: search timed out)</title></circle>
-<circle cx="502.8" cy="236.2" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2026-03: 27,105 (partial: search timed out)</title></circle>
-<circle cx="546.7" cy="242.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-04: 20,495 (partial: search timed out)</title></circle>
-<circle cx="546.7" cy="242.1" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2026-04: 20,495 (partial: search timed out)</title></circle>
-<circle cx="590.6" cy="242.8" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-05: 19,782</title></circle>
-<circle cx="634.5" cy="254.9" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-06: 11,127</title></circle>
-<circle cx="678.4" cy="268.6" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-07: 5,803</title></circle>
-<circle cx="722.2" cy="297.8" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-08: 1,438</title></circle>
-<circle cx="766.1" cy="304.8" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-09: 1,030</title></circle>
-<circle cx="810" cy="304.8" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-10: 1,031</title></circle>
-<path d="M64 290.7 L107.9 281.4 L151.8 287 L195.6 284.9 L239.5 282 L283.4 280 L327.3 283.6 L371.2 268.3 L415.1 252.1 L458.9 238.1 L502.8 235.3 L546.7 236.1 L590.6 237.3 L634.5 240.2 L678.4 241.2 L722.2 240.5 L766.1 238.1 L810 238.8" fill="none" stroke="#e34948" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="64" cy="290.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2025-05: 2,017 (partial: search timed out)</title></circle>
-<circle cx="64" cy="290.7" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2025-05: 2,017 (partial: search timed out)</title></circle>
-<circle cx="107.9" cy="281.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2025-06: 3,151 (partial: search timed out)</title></circle>
-<circle cx="107.9" cy="281.4" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2025-06: 3,151 (partial: search timed out)</title></circle>
-<circle cx="151.8" cy="287" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2025-07: 2,408 (partial: search timed out)</title></circle>
-<circle cx="151.8" cy="287" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2025-07: 2,408 (partial: search timed out)</title></circle>
-<circle cx="195.6" cy="284.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2025-08: 2,662 (partial: search timed out)</title></circle>
-<circle cx="195.6" cy="284.9" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2025-08: 2,662 (partial: search timed out)</title></circle>
-<circle cx="239.5" cy="282" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2025-09: 3,061 (partial: search timed out)</title></circle>
-<circle cx="239.5" cy="282" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2025-09: 3,061 (partial: search timed out)</title></circle>
-<circle cx="283.4" cy="280" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2025-10: 3,361 (partial: search timed out)</title></circle>
-<circle cx="283.4" cy="280" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2025-10: 3,361 (partial: search timed out)</title></circle>
-<circle cx="327.3" cy="283.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2025-11: 2,830 (partial: search timed out)</title></circle>
-<circle cx="327.3" cy="283.6" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2025-11: 2,830 (partial: search timed out)</title></circle>
-<circle cx="371.2" cy="268.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2025-12: 5,880 (partial: search timed out)</title></circle>
-<circle cx="371.2" cy="268.3" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2025-12: 5,880 (partial: search timed out)</title></circle>
-<circle cx="415.1" cy="252.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-01: 12,716 (partial: search timed out)</title></circle>
-<circle cx="415.1" cy="252.1" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2026-01: 12,716 (partial: search timed out)</title></circle>
-<circle cx="458.9" cy="238.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-02: 24,791 (partial: search timed out)</title></circle>
-<circle cx="458.9" cy="238.1" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2026-02: 24,791 (partial: search timed out)</title></circle>
-<circle cx="502.8" cy="235.3" r="4" fill="#e34948" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-03: 28,387</title></circle>
-<circle cx="546.7" cy="236.1" r="4" fill="#e34948" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-04: 27,274</title></circle>
-<circle cx="590.6" cy="237.3" r="4" fill="#e34948" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-05: 25,789</title></circle>
-<circle cx="634.5" cy="240.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-06: 22,399 (partial: search timed out)</title></circle>
-<circle cx="634.5" cy="240.2" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2026-06: 22,399 (partial: search timed out)</title></circle>
-<circle cx="678.4" cy="241.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-07: 21,413 (partial: search timed out)</title></circle>
-<circle cx="678.4" cy="241.2" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2026-07: 21,413 (partial: search timed out)</title></circle>
-<circle cx="722.2" cy="240.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-08: 22,105 (partial: search timed out)</title></circle>
-<circle cx="722.2" cy="240.5" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2026-08: 22,105 (partial: search timed out)</title></circle>
-<circle cx="766.1" cy="238.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-09: 24,783 (partial: search timed out)</title></circle>
-<circle cx="766.1" cy="238.1" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2026-09: 24,783 (partial: search timed out)</title></circle>
-<circle cx="810" cy="238.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-10: 23,997 (partial: search timed out)</title></circle>
-<circle cx="810" cy="238.8" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2026-10: 23,997 (partial: search timed out)</title></circle>
-<text x="822" y="109.9" font-size="11" fill="#52514e">Claude Code <tspan fill="#898781" font-variant-numeric="tabular-nums">14M</tspan></text>
-<text x="822" y="163.3" font-size="11" fill="#52514e">Cursor <tspan fill="#898781" font-variant-numeric="tabular-nums">1.1M</tspan></text>
-<line x1="816" y1="171.2" x2="818" y2="173.3" stroke="#c3c2b7" stroke-width="1"/>
-<text x="822" y="177.3" font-size="11" fill="#52514e">GitHub Copilot <tspan fill="#898781" font-variant-numeric="tabular-nums">601K</tspan></text>
-<line x1="816" y1="184.2" x2="818" y2="187.3" stroke="#c3c2b7" stroke-width="1"/>
-<text x="822" y="191.3" font-size="11" fill="#52514e">OpenAI Codex <tspan fill="#898781" font-variant-numeric="tabular-nums">323K</tspan></text>
-<text x="822" y="229.4" font-size="11" fill="#52514e">Aider <tspan fill="#898781" font-variant-numeric="tabular-nums">45K</tspan></text>
-<text x="822" y="243.4" font-size="11" fill="#52514e">Jules <tspan fill="#898781" font-variant-numeric="tabular-nums">24K</tspan></text>
-<text x="822" y="308.8" font-size="11" fill="#52514e">Gemini <tspan fill="#898781" font-variant-numeric="tabular-nums">1K</tspan></text>
-<line x1="816" y1="309.6" x2="818" y2="318.8" stroke="#c3c2b7" stroke-width="1"/>
-<text x="822" y="322.8" font-size="11" fill="#52514e">Devin <tspan fill="#898781" font-variant-numeric="tabular-nums">821</tspan></text>
+<path d="M64 205.9 L107.9 174.4 L151.8 165.2 L195.6 161 L239.5 160.2 L283.4 150.2 L327.3 148 L371.2 142.2 L415.1 127.9 L458.9 121 L502.8 112.7 L546.7 111.7 L590.6 116 L634.5 106.7 L678.4 101 L722.2 104.7 L766.1 108.4 L810 103.7" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64" cy="205.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2025-05: 43,718 (partial: search timed out)</title></circle>
+<circle cx="64" cy="205.9" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2025-05: 43,718 (partial: search timed out)</title></circle>
+<circle cx="107.9" cy="174.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2025-06: 243,397 (partial: search timed out)</title></circle>
+<circle cx="107.9" cy="174.4" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2025-06: 243,397 (partial: search timed out)</title></circle>
+<circle cx="151.8" cy="165.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2025-07: 403,009 (partial: search timed out)</title></circle>
+<circle cx="151.8" cy="165.2" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2025-07: 403,009 (partial: search timed out)</title></circle>
+<circle cx="195.6" cy="161" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2025-08: 505,367 (partial: search timed out)</title></circle>
+<circle cx="195.6" cy="161" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2025-08: 505,367 (partial: search timed out)</title></circle>
+<circle cx="239.5" cy="160.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2025-09: 529,228 (partial: search timed out)</title></circle>
+<circle cx="239.5" cy="160.2" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2025-09: 529,228 (partial: search timed out)</title></circle>
+<circle cx="283.4" cy="150.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2025-10: 909,313 (partial: search timed out)</title></circle>
+<circle cx="283.4" cy="150.2" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2025-10: 909,313 (partial: search timed out)</title></circle>
+<circle cx="327.3" cy="148" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2025-11: 1,028,217 (partial: search timed out)</title></circle>
+<circle cx="327.3" cy="148" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2025-11: 1,028,217 (partial: search timed out)</title></circle>
+<circle cx="371.2" cy="142.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2025-12: 1,411,864 (partial: search timed out)</title></circle>
+<circle cx="371.2" cy="142.2" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2025-12: 1,411,864 (partial: search timed out)</title></circle>
+<circle cx="415.1" cy="127.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-01: 3,068,382 (partial: search timed out)</title></circle>
+<circle cx="415.1" cy="127.9" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-01: 3,068,382 (partial: search timed out)</title></circle>
+<circle cx="458.9" cy="121" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-02: 4,486,203 (partial: search timed out)</title></circle>
+<circle cx="458.9" cy="121" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-02: 4,486,203 (partial: search timed out)</title></circle>
+<circle cx="502.8" cy="112.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-03: 7,050,294 (partial: search timed out)</title></circle>
+<circle cx="502.8" cy="112.7" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-03: 7,050,294 (partial: search timed out)</title></circle>
+<circle cx="546.7" cy="111.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-04: 7,431,224 (partial: search timed out)</title></circle>
+<circle cx="546.7" cy="111.7" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-04: 7,431,224 (partial: search timed out)</title></circle>
+<circle cx="590.6" cy="116" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-05: 5,873,242 (partial: search timed out)</title></circle>
+<circle cx="590.6" cy="116" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-05: 5,873,242 (partial: search timed out)</title></circle>
+<circle cx="634.5" cy="106.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-06: 9,731,761 (partial: search timed out)</title></circle>
+<circle cx="634.5" cy="106.7" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-06: 9,731,761 (partial: search timed out)</title></circle>
+<circle cx="678.4" cy="101" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-07: 13,279,512 (partial: search timed out)</title></circle>
+<circle cx="678.4" cy="101" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-07: 13,279,512 (partial: search timed out)</title></circle>
+<circle cx="722.2" cy="104.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-08: 10,859,672 (partial: search timed out)</title></circle>
+<circle cx="722.2" cy="104.7" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-08: 10,859,672 (partial: search timed out)</title></circle>
+<circle cx="766.1" cy="108.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-09: 8,877,609 (partial: search timed out)</title></circle>
+<circle cx="766.1" cy="108.4" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-09: 8,877,609 (partial: search timed out)</title></circle>
+<circle cx="810" cy="103.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Claude Code, 2026-10: 11,460,058 (partial: search timed out)</title></circle>
+<circle cx="810" cy="103.7" r="3" fill="none" stroke="#2a78d6" stroke-width="2"><title>Claude Code, 2026-10: 11,460,058 (partial: search timed out)</title></circle>
+<path d="M64 209.2 L107.9 205.3 L151.8 199.9 L195.6 198.1 L239.5 196 L283.4 189 L327.3 186.8 L371.2 188.8 L415.1 186.2 L458.9 175.5 L502.8 162.6 L546.7 153.9 L590.6 160.4 L634.5 169.8 L678.4 170.7 L722.2 170.4 L766.1 166.9 L810 154" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64" cy="209.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2025-05: 36,609 (partial: search timed out)</title></circle>
+<circle cx="64" cy="209.2" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2025-05: 36,609 (partial: search timed out)</title></circle>
+<circle cx="107.9" cy="205.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2025-06: 45,313 (partial: search timed out)</title></circle>
+<circle cx="107.9" cy="205.3" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2025-06: 45,313 (partial: search timed out)</title></circle>
+<circle cx="151.8" cy="199.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2025-07: 60,820 (partial: search timed out)</title></circle>
+<circle cx="151.8" cy="199.9" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2025-07: 60,820 (partial: search timed out)</title></circle>
+<circle cx="195.6" cy="198.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2025-08: 66,896 (partial: search timed out)</title></circle>
+<circle cx="195.6" cy="198.1" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2025-08: 66,896 (partial: search timed out)</title></circle>
+<circle cx="239.5" cy="196" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2025-09: 75,055 (partial: search timed out)</title></circle>
+<circle cx="239.5" cy="196" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2025-09: 75,055 (partial: search timed out)</title></circle>
+<circle cx="283.4" cy="189" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2025-10: 109,827 (partial: search timed out)</title></circle>
+<circle cx="283.4" cy="189" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2025-10: 109,827 (partial: search timed out)</title></circle>
+<circle cx="327.3" cy="186.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2025-11: 124,030 (partial: search timed out)</title></circle>
+<circle cx="327.3" cy="186.8" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2025-11: 124,030 (partial: search timed out)</title></circle>
+<circle cx="371.2" cy="188.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2025-12: 111,387 (partial: search timed out)</title></circle>
+<circle cx="371.2" cy="188.8" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2025-12: 111,387 (partial: search timed out)</title></circle>
+<circle cx="415.1" cy="186.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-01: 127,994 (partial: search timed out)</title></circle>
+<circle cx="415.1" cy="186.2" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-01: 127,994 (partial: search timed out)</title></circle>
+<circle cx="458.9" cy="175.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-02: 229,358 (partial: search timed out)</title></circle>
+<circle cx="458.9" cy="175.5" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-02: 229,358 (partial: search timed out)</title></circle>
+<circle cx="502.8" cy="162.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-03: 464,691 (partial: search timed out)</title></circle>
+<circle cx="502.8" cy="162.6" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-03: 464,691 (partial: search timed out)</title></circle>
+<circle cx="546.7" cy="153.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-04: 745,874 (partial: search timed out)</title></circle>
+<circle cx="546.7" cy="153.9" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-04: 745,874 (partial: search timed out)</title></circle>
+<circle cx="590.6" cy="160.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-05: 523,874 (partial: search timed out)</title></circle>
+<circle cx="590.6" cy="160.4" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-05: 523,874 (partial: search timed out)</title></circle>
+<circle cx="634.5" cy="169.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-06: 312,457 (partial: search timed out)</title></circle>
+<circle cx="634.5" cy="169.8" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-06: 312,457 (partial: search timed out)</title></circle>
+<circle cx="678.4" cy="170.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-07: 298,559 (partial: search timed out)</title></circle>
+<circle cx="678.4" cy="170.7" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-07: 298,559 (partial: search timed out)</title></circle>
+<circle cx="722.2" cy="170.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-08: 303,012 (partial: search timed out)</title></circle>
+<circle cx="722.2" cy="170.4" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-08: 303,012 (partial: search timed out)</title></circle>
+<circle cx="766.1" cy="166.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-09: 366,255 (partial: search timed out)</title></circle>
+<circle cx="766.1" cy="166.9" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-09: 366,255 (partial: search timed out)</title></circle>
+<circle cx="810" cy="154" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>GitHub Copilot, 2026-10: 740,720 (partial: search timed out)</title></circle>
+<circle cx="810" cy="154" r="3" fill="none" stroke="#eb6834" stroke-width="2"><title>GitHub Copilot, 2026-10: 740,720 (partial: search timed out)</title></circle>
+<path d="M64 369.1 L107.9 351.1 L151.8 336.8 L195.6 332.2 L239.5 267 L283.4 248.5 L327.3 271.6 L371.2 277 L415.1 250.2 L458.9 212.3 L502.8 196.5 L546.7 195.4 L590.6 191.6 L634.5 187.7 L678.4 191 L722.2 190.4 L766.1 188 L810 169.3" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64" cy="369.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2025-05: 6 (partial: search timed out)</title></circle>
+<circle cx="64" cy="369.1" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2025-05: 6 (partial: search timed out)</title></circle>
+<circle cx="107.9" cy="351.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2025-06: 16 (partial: search timed out)</title></circle>
+<circle cx="107.9" cy="351.1" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2025-06: 16 (partial: search timed out)</title></circle>
+<circle cx="151.8" cy="336.8" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2025-07: 35</title></circle>
+<circle cx="195.6" cy="332.2" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2025-08: 45</title></circle>
+<circle cx="239.5" cy="267" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2025-09: 1,565 (partial: search timed out)</title></circle>
+<circle cx="239.5" cy="267" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2025-09: 1,565 (partial: search timed out)</title></circle>
+<circle cx="283.4" cy="248.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2025-10: 4,300 (partial: search timed out)</title></circle>
+<circle cx="283.4" cy="248.5" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2025-10: 4,300 (partial: search timed out)</title></circle>
+<circle cx="327.3" cy="271.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2025-11: 1,219 (partial: search timed out)</title></circle>
+<circle cx="327.3" cy="271.6" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2025-11: 1,219 (partial: search timed out)</title></circle>
+<circle cx="371.2" cy="277" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2025-12: 907 (partial: search timed out)</title></circle>
+<circle cx="371.2" cy="277" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2025-12: 907 (partial: search timed out)</title></circle>
+<circle cx="415.1" cy="250.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-01: 3,922 (partial: search timed out)</title></circle>
+<circle cx="415.1" cy="250.2" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-01: 3,922 (partial: search timed out)</title></circle>
+<circle cx="458.9" cy="212.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-02: 30,911 (partial: search timed out)</title></circle>
+<circle cx="458.9" cy="212.3" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-02: 30,911 (partial: search timed out)</title></circle>
+<circle cx="502.8" cy="196.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-03: 73,138 (partial: search timed out)</title></circle>
+<circle cx="502.8" cy="196.5" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-03: 73,138 (partial: search timed out)</title></circle>
+<circle cx="546.7" cy="195.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-04: 77,635 (partial: search timed out)</title></circle>
+<circle cx="546.7" cy="195.4" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-04: 77,635 (partial: search timed out)</title></circle>
+<circle cx="590.6" cy="191.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-05: 95,514 (partial: search timed out)</title></circle>
+<circle cx="590.6" cy="191.6" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-05: 95,514 (partial: search timed out)</title></circle>
+<circle cx="634.5" cy="187.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-06: 118,323 (partial: search timed out)</title></circle>
+<circle cx="634.5" cy="187.7" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-06: 118,323 (partial: search timed out)</title></circle>
+<circle cx="678.4" cy="191" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-07: 98,641 (partial: search timed out)</title></circle>
+<circle cx="678.4" cy="191" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-07: 98,641 (partial: search timed out)</title></circle>
+<circle cx="722.2" cy="190.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-08: 101,702 (partial: search timed out)</title></circle>
+<circle cx="722.2" cy="190.4" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-08: 101,702 (partial: search timed out)</title></circle>
+<circle cx="766.1" cy="188" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-09: 116,358 (partial: search timed out)</title></circle>
+<circle cx="766.1" cy="188" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-09: 116,358 (partial: search timed out)</title></circle>
+<circle cx="810" cy="169.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>OpenAI Codex, 2026-10: 321,825 (partial: search timed out)</title></circle>
+<circle cx="810" cy="169.3" r="3" fill="none" stroke="#1baf7a" stroke-width="2"><title>OpenAI Codex, 2026-10: 321,825 (partial: search timed out)</title></circle>
+<path d="M64 302.9 L107.9 231.5 L151.8 227.2 L195.6 226.6 L239.5 235 L283.4 231.9 L327.3 236.4 L371.2 234.4 L415.1 214.4 L458.9 159.1 L502.8 218.6 L546.7 216.9 L590.6 155 L634.5 149.1 L678.4 142.7 L722.2 144.4 L766.1 149.5 L810 148.2" fill="none" stroke="#eda100" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64" cy="302.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2025-05: 222 (partial: search timed out)</title></circle>
+<circle cx="64" cy="302.9" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2025-05: 222 (partial: search timed out)</title></circle>
+<circle cx="107.9" cy="231.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2025-06: 10,835 (partial: search timed out)</title></circle>
+<circle cx="107.9" cy="231.5" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2025-06: 10,835 (partial: search timed out)</title></circle>
+<circle cx="151.8" cy="227.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2025-07: 13,753 (partial: search timed out)</title></circle>
+<circle cx="151.8" cy="227.2" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2025-07: 13,753 (partial: search timed out)</title></circle>
+<circle cx="195.6" cy="226.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2025-08: 14,163 (partial: search timed out)</title></circle>
+<circle cx="195.6" cy="226.6" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2025-08: 14,163 (partial: search timed out)</title></circle>
+<circle cx="239.5" cy="235" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2025-09: 8,962 (partial: search timed out)</title></circle>
+<circle cx="239.5" cy="235" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2025-09: 8,962 (partial: search timed out)</title></circle>
+<circle cx="283.4" cy="231.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2025-10: 10,627 (partial: search timed out)</title></circle>
+<circle cx="283.4" cy="231.9" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2025-10: 10,627 (partial: search timed out)</title></circle>
+<circle cx="327.3" cy="236.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2025-11: 8,299 (partial: search timed out)</title></circle>
+<circle cx="327.3" cy="236.4" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2025-11: 8,299 (partial: search timed out)</title></circle>
+<circle cx="371.2" cy="234.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2025-12: 9,256 (partial: search timed out)</title></circle>
+<circle cx="371.2" cy="234.4" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2025-12: 9,256 (partial: search timed out)</title></circle>
+<circle cx="415.1" cy="214.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-01: 27,623 (partial: search timed out)</title></circle>
+<circle cx="415.1" cy="214.4" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-01: 27,623 (partial: search timed out)</title></circle>
+<circle cx="458.9" cy="159.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-02: 561,500 (partial: search timed out)</title></circle>
+<circle cx="458.9" cy="159.1" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-02: 561,500 (partial: search timed out)</title></circle>
+<circle cx="502.8" cy="218.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-03: 21,881 (partial: search timed out)</title></circle>
+<circle cx="502.8" cy="218.6" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-03: 21,881 (partial: search timed out)</title></circle>
+<circle cx="546.7" cy="216.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-04: 24,100 (partial: search timed out)</title></circle>
+<circle cx="546.7" cy="216.9" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-04: 24,100 (partial: search timed out)</title></circle>
+<circle cx="590.6" cy="155" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-05: 699,817 (partial: search timed out)</title></circle>
+<circle cx="590.6" cy="155" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-05: 699,817 (partial: search timed out)</title></circle>
+<circle cx="634.5" cy="149.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-06: 969,743 (partial: search timed out)</title></circle>
+<circle cx="634.5" cy="149.1" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-06: 969,743 (partial: search timed out)</title></circle>
+<circle cx="678.4" cy="142.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-07: 1,369,689 (partial: search timed out)</title></circle>
+<circle cx="678.4" cy="142.7" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-07: 1,369,689 (partial: search timed out)</title></circle>
+<circle cx="722.2" cy="144.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-08: 1,250,538 (partial: search timed out)</title></circle>
+<circle cx="722.2" cy="144.4" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-08: 1,250,538 (partial: search timed out)</title></circle>
+<circle cx="766.1" cy="149.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-09: 947,466 (partial: search timed out)</title></circle>
+<circle cx="766.1" cy="149.5" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-09: 947,466 (partial: search timed out)</title></circle>
+<circle cx="810" cy="148.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Cursor, 2026-10: 1,015,816 (partial: search timed out)</title></circle>
+<circle cx="810" cy="148.2" r="3" fill="none" stroke="#eda100" stroke-width="2"><title>Cursor, 2026-10: 1,015,816 (partial: search timed out)</title></circle>
+<path d="M64 243.4 L107.9 241.7 L151.8 225.1 L195.6 223.2 L239.5 227.5 L283.4 226.9 L327.3 223 L371.2 228.7 L415.1 227.8 L458.9 226.8 L502.8 220 L546.7 216.7 L590.6 213.3 L634.5 216.7 L678.4 214.1 L722.2 213.1 L766.1 210.8 L810 205.4" fill="none" stroke="#e87ba4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64" cy="243.4" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2025-05: 5,682</title></circle>
+<circle cx="107.9" cy="241.7" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2025-06: 6,209</title></circle>
+<circle cx="151.8" cy="225.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2025-07: 15,379 (partial: search timed out)</title></circle>
+<circle cx="151.8" cy="225.1" r="3" fill="none" stroke="#e87ba4" stroke-width="2"><title>Aider, 2025-07: 15,379 (partial: search timed out)</title></circle>
+<circle cx="195.6" cy="223.2" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2025-08: 17,081</title></circle>
+<circle cx="239.5" cy="227.5" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2025-09: 13,479</title></circle>
+<circle cx="283.4" cy="226.9" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2025-10: 13,955</title></circle>
+<circle cx="327.3" cy="223" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2025-11: 17,200</title></circle>
+<circle cx="371.2" cy="228.7" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2025-12: 12,669</title></circle>
+<circle cx="415.1" cy="227.8" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-01: 13,296</title></circle>
+<circle cx="458.9" cy="226.8" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-02: 13,992</title></circle>
+<circle cx="502.8" cy="220" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-03: 20,335</title></circle>
+<circle cx="546.7" cy="216.7" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-04: 24,316</title></circle>
+<circle cx="590.6" cy="213.3" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-05: 29,231</title></circle>
+<circle cx="634.5" cy="216.7" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-06: 24,313</title></circle>
+<circle cx="678.4" cy="214.1" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-07: 27,971</title></circle>
+<circle cx="722.2" cy="213.1" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-08: 29,514</title></circle>
+<circle cx="766.1" cy="210.8" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-09: 33,590</title></circle>
+<circle cx="810" cy="205.4" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>Aider, 2026-10: 44,918</title></circle>
+<path d="M64 288.3 L107.9 316.8 L151.8 281.6 L195.6 308.6 L239.5 313.3 L283.4 316.1 L327.3 317.1 L371.2 316.4 L415.1 313.6 L458.9 257.8 L502.8 254.6 L546.7 256.1 L590.6 273.8 L634.5 282.6 L678.4 276.4 L722.2 277.7 L766.1 272.9 L810 274.3" fill="none" stroke="#008300" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64" cy="288.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2025-05: 490 (partial: search timed out)</title></circle>
+<circle cx="64" cy="288.3" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2025-05: 490 (partial: search timed out)</title></circle>
+<circle cx="107.9" cy="316.8" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2025-06: 104</title></circle>
+<circle cx="151.8" cy="281.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2025-07: 707 (partial: search timed out)</title></circle>
+<circle cx="151.8" cy="281.6" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2025-07: 707 (partial: search timed out)</title></circle>
+<circle cx="195.6" cy="308.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2025-08: 162 (partial: search timed out)</title></circle>
+<circle cx="195.6" cy="308.6" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2025-08: 162 (partial: search timed out)</title></circle>
+<circle cx="239.5" cy="313.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2025-09: 126 (partial: search timed out)</title></circle>
+<circle cx="239.5" cy="313.3" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2025-09: 126 (partial: search timed out)</title></circle>
+<circle cx="283.4" cy="316.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2025-10: 108 (partial: search timed out)</title></circle>
+<circle cx="283.4" cy="316.1" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2025-10: 108 (partial: search timed out)</title></circle>
+<circle cx="327.3" cy="317.1" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2025-11: 102</title></circle>
+<circle cx="371.2" cy="316.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2025-12: 106 (partial: search timed out)</title></circle>
+<circle cx="371.2" cy="316.4" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2025-12: 106 (partial: search timed out)</title></circle>
+<circle cx="415.1" cy="313.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-01: 124 (partial: search timed out)</title></circle>
+<circle cx="415.1" cy="313.6" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-01: 124 (partial: search timed out)</title></circle>
+<circle cx="458.9" cy="257.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-02: 2,584 (partial: search timed out)</title></circle>
+<circle cx="458.9" cy="257.8" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-02: 2,584 (partial: search timed out)</title></circle>
+<circle cx="502.8" cy="254.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-03: 3,088 (partial: search timed out)</title></circle>
+<circle cx="502.8" cy="254.6" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-03: 3,088 (partial: search timed out)</title></circle>
+<circle cx="546.7" cy="256.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-04: 2,841 (partial: search timed out)</title></circle>
+<circle cx="546.7" cy="256.1" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-04: 2,841 (partial: search timed out)</title></circle>
+<circle cx="590.6" cy="273.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-05: 1,080 (partial: search timed out)</title></circle>
+<circle cx="590.6" cy="273.8" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-05: 1,080 (partial: search timed out)</title></circle>
+<circle cx="634.5" cy="282.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-06: 669 (partial: search timed out)</title></circle>
+<circle cx="634.5" cy="282.6" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-06: 669 (partial: search timed out)</title></circle>
+<circle cx="678.4" cy="276.4" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-07: 938 (partial: search timed out)</title></circle>
+<circle cx="678.4" cy="276.4" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-07: 938 (partial: search timed out)</title></circle>
+<circle cx="722.2" cy="277.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-08: 877 (partial: search timed out)</title></circle>
+<circle cx="722.2" cy="277.7" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-08: 877 (partial: search timed out)</title></circle>
+<circle cx="766.1" cy="272.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-09: 1,139 (partial: search timed out)</title></circle>
+<circle cx="766.1" cy="272.9" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-09: 1,139 (partial: search timed out)</title></circle>
+<circle cx="810" cy="274.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Devin, 2026-10: 1,056 (partial: search timed out)</title></circle>
+<circle cx="810" cy="274.3" r="3" fill="none" stroke="#008300" stroke-width="2"><title>Devin, 2026-10: 1,056 (partial: search timed out)</title></circle>
+<path d="M64 289.1 L107.9 244.7 L151.8 222.6 L195.6 211.8 L239.5 212.6 L283.4 210.9 L327.3 211.8 L371.2 212.1 L415.1 214.5 L458.9 216.3 L502.8 214.3 L546.7 219.4 L590.6 220.1 L634.5 230.6 L678.4 242.4 L722.2 267.3 L766.1 273.2 L810 274.9" fill="none" stroke="#6250d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64" cy="289.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2025-05: 469 (partial: search timed out)</title></circle>
+<circle cx="64" cy="289.1" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2025-05: 469 (partial: search timed out)</title></circle>
+<circle cx="107.9" cy="244.7" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2025-06: 5,296</title></circle>
+<circle cx="151.8" cy="222.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2025-07: 17,660 (partial: search timed out)</title></circle>
+<circle cx="151.8" cy="222.6" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2025-07: 17,660 (partial: search timed out)</title></circle>
+<circle cx="195.6" cy="211.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2025-08: 31,818 (partial: search timed out)</title></circle>
+<circle cx="195.6" cy="211.8" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2025-08: 31,818 (partial: search timed out)</title></circle>
+<circle cx="239.5" cy="212.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2025-09: 30,326 (partial: search timed out)</title></circle>
+<circle cx="239.5" cy="212.6" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2025-09: 30,326 (partial: search timed out)</title></circle>
+<circle cx="283.4" cy="210.9" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2025-10: 33,426 (partial: search timed out)</title></circle>
+<circle cx="283.4" cy="210.9" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2025-10: 33,426 (partial: search timed out)</title></circle>
+<circle cx="327.3" cy="211.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2025-11: 31,799 (partial: search timed out)</title></circle>
+<circle cx="327.3" cy="211.8" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2025-11: 31,799 (partial: search timed out)</title></circle>
+<circle cx="371.2" cy="212.1" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2025-12: 31,316 (partial: search timed out)</title></circle>
+<circle cx="371.2" cy="212.1" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2025-12: 31,316 (partial: search timed out)</title></circle>
+<circle cx="415.1" cy="214.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-01: 27,394 (partial: search timed out)</title></circle>
+<circle cx="415.1" cy="214.5" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2026-01: 27,394 (partial: search timed out)</title></circle>
+<circle cx="458.9" cy="216.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-02: 24,790 (partial: search timed out)</title></circle>
+<circle cx="458.9" cy="216.3" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2026-02: 24,790 (partial: search timed out)</title></circle>
+<circle cx="502.8" cy="214.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-03: 27,759 (partial: search timed out)</title></circle>
+<circle cx="502.8" cy="214.3" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2026-03: 27,759 (partial: search timed out)</title></circle>
+<circle cx="546.7" cy="219.4" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-04: 21,030</title></circle>
+<circle cx="590.6" cy="220.1" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-05: 20,213</title></circle>
+<circle cx="634.5" cy="230.6" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-06: 11,391 (partial: search timed out)</title></circle>
+<circle cx="634.5" cy="230.6" r="3" fill="none" stroke="#6250d6" stroke-width="2"><title>Gemini, 2026-06: 11,391 (partial: search timed out)</title></circle>
+<circle cx="678.4" cy="242.4" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-07: 5,996</title></circle>
+<circle cx="722.2" cy="267.3" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-08: 1,541</title></circle>
+<circle cx="766.1" cy="273.2" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-09: 1,118</title></circle>
+<circle cx="810" cy="274.9" r="4" fill="#6250d6" stroke="#fcfcfb" stroke-width="2"><title>Gemini, 2026-10: 1,020</title></circle>
+<path d="M64 262 L107.9 254 L151.8 258.9 L195.6 257.2 L239.5 254.6 L283.4 252.7 L327.3 256.1 L371.2 242.7 L415.1 228 L458.9 216.3 L502.8 213.8 L546.7 214.6 L590.6 216 L634.5 217.7 L678.4 219.2 L722.2 218.5 L766.1 216.4 L810 217" fill="none" stroke="#e34948" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64" cy="262" r="4" fill="#e34948" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2025-05: 2,064</title></circle>
+<circle cx="107.9" cy="254" r="4" fill="#e34948" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2025-06: 3,182</title></circle>
+<circle cx="151.8" cy="258.9" r="4" fill="#e34948" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2025-07: 2,444</title></circle>
+<circle cx="195.6" cy="257.2" r="4" fill="#e34948" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2025-08: 2,679</title></circle>
+<circle cx="239.5" cy="254.6" r="4" fill="#e34948" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2025-09: 3,085</title></circle>
+<circle cx="283.4" cy="252.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2025-10: 3,425 (partial: search timed out)</title></circle>
+<circle cx="283.4" cy="252.7" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2025-10: 3,425 (partial: search timed out)</title></circle>
+<circle cx="327.3" cy="256.1" r="4" fill="#e34948" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2025-11: 2,845</title></circle>
+<circle cx="371.2" cy="242.7" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2025-12: 5,908 (partial: search timed out)</title></circle>
+<circle cx="371.2" cy="242.7" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2025-12: 5,908 (partial: search timed out)</title></circle>
+<circle cx="415.1" cy="228" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-01: 13,156 (partial: search timed out)</title></circle>
+<circle cx="415.1" cy="228" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2026-01: 13,156 (partial: search timed out)</title></circle>
+<circle cx="458.9" cy="216.3" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-02: 24,904 (partial: search timed out)</title></circle>
+<circle cx="458.9" cy="216.3" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2026-02: 24,904 (partial: search timed out)</title></circle>
+<circle cx="502.8" cy="213.8" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-03: 28,396 (partial: search timed out)</title></circle>
+<circle cx="502.8" cy="213.8" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2026-03: 28,396 (partial: search timed out)</title></circle>
+<circle cx="546.7" cy="214.6" r="4" fill="#e34948" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-04: 27,310</title></circle>
+<circle cx="590.6" cy="216" r="4" fill="#e34948" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-05: 25,194</title></circle>
+<circle cx="634.5" cy="217.7" r="4" fill="#e34948" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-06: 23,011</title></circle>
+<circle cx="678.4" cy="219.2" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-07: 21,241 (partial: search timed out)</title></circle>
+<circle cx="678.4" cy="219.2" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2026-07: 21,241 (partial: search timed out)</title></circle>
+<circle cx="722.2" cy="218.5" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-08: 22,084 (partial: search timed out)</title></circle>
+<circle cx="722.2" cy="218.5" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2026-08: 22,084 (partial: search timed out)</title></circle>
+<circle cx="766.1" cy="216.4" r="4" fill="#e34948" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-09: 24,766</title></circle>
+<circle cx="810" cy="217" r="4" fill="#fcfcfb" stroke="#fcfcfb" stroke-width="2"><title>Jules, 2026-10: 23,866 (partial: search timed out)</title></circle>
+<circle cx="810" cy="217" r="3" fill="none" stroke="#e34948" stroke-width="2"><title>Jules, 2026-10: 23,866 (partial: search timed out)</title></circle>
+<text x="822" y="107.7" font-size="11" fill="#52514e">Claude Code <tspan fill="#898781" font-variant-numeric="tabular-nums">11M</tspan></text>
+<text x="822" y="152.2" font-size="11" fill="#52514e">Cursor <tspan fill="#898781" font-variant-numeric="tabular-nums">1M</tspan></text>
+<line x1="816" y1="154" x2="818" y2="162.2" stroke="#c3c2b7" stroke-width="1"/>
+<text x="822" y="166.2" font-size="11" fill="#52514e">GitHub Copilot <tspan fill="#898781" font-variant-numeric="tabular-nums">741K</tspan></text>
+<line x1="816" y1="169.3" x2="818" y2="176.2" stroke="#c3c2b7" stroke-width="1"/>
+<text x="822" y="180.2" font-size="11" fill="#52514e">OpenAI Codex <tspan fill="#898781" font-variant-numeric="tabular-nums">322K</tspan></text>
+<text x="822" y="209.4" font-size="11" fill="#52514e">Aider <tspan fill="#898781" font-variant-numeric="tabular-nums">45K</tspan></text>
+<line x1="816" y1="217" x2="818" y2="219.4" stroke="#c3c2b7" stroke-width="1"/>
+<text x="822" y="223.4" font-size="11" fill="#52514e">Jules <tspan fill="#898781" font-variant-numeric="tabular-nums">24K</tspan></text>
+<text x="822" y="278.3" font-size="11" fill="#52514e">Devin <tspan fill="#898781" font-variant-numeric="tabular-nums">1.1K</tspan></text>
+<line x1="816" y1="274.9" x2="818" y2="288.3" stroke="#c3c2b7" stroke-width="1"/>
+<text x="822" y="292.3" font-size="11" fill="#52514e">Gemini <tspan fill="#898781" font-variant-numeric="tabular-nums">1K</tspan></text>
 <line x1="64" x2="82" y1="448" y2="448" stroke="#2a78d6" stroke-width="2" stroke-linecap="round"/>
 <circle cx="73" cy="448" r="3.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
 <text x="90" y="452" font-size="12" fill="#52514e">Claude Code</text>
@@ -339,5 +339,5 @@
 <text x="78" y="498" font-size="11" fill="#898781">complete count</text>
 <circle cx="184" cy="494" r="3" fill="#fcfcfb" stroke="#52514e" stroke-width="2"/>
 <text x="194" y="498" font-size="11" fill="#898781">partial count: GitHub's search timed out (incomplete_results), the true number is higher</text>
-<text x="944" y="508" font-size="10" text-anchor="end" fill="#898781">github.com/Quigles1337/agent-blame · 2026-11-23</text>
+<text x="944" y="508" font-size="10" text-anchor="end" fill="#898781">github.com/Quigles1337/agent-blame · 2026-11-30</text>
 </svg>
