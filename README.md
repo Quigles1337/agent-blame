@@ -39,9 +39,9 @@ How much AI co-authorship is there on GitHub as a whole, and is it growing? [`sc
 Read these as a floor, not a census: GitHub's search only indexes default-branch commits of repositories it has indexed, trailers are voluntary and some workflows strip them, and each number is the search API's `total_count`, which is a partial count whenever the search hits GitHub's time limit (marked † below; that is the case for every `Co-authored-by` phrase query). The order of magnitude and the direction of travel are more trustworthy than any individual month-over-month figure.
 
 <!-- trends:start -->
-**2026-11** (month-over-month in parentheses; † = partial count, GitHub's search timed out): Claude Code 26M† (+41%) · GitHub Copilot 798K† (+76%) · OpenAI Codex 354K† (+28%) · Cursor 611K† (-19%) · Aider 51K (+16%) · Devin 2K† (+44%) · Gemini 2.6K (+149%) · Jules 6.6K† (-72%).
+**2026-11** (month-over-month in parentheses; † = partial count, GitHub's search timed out): Claude Code 17M† (+17%) · GitHub Copilot 796K† (+67%) · OpenAI Codex 281K† (+31%) · Cursor 550K† (-38%) · Aider 52K (+17%) · Devin 2K† (+4.6%) · Gemini 2.8K (+134%) · Jules 6.6K (-71%).
 
-Queries, one per agent and calendar month: `"Co-authored-by: Claude"`, `"Co-authored-by: Copilot"`, `"Co-authored-by: Codex"`, `"Co-authored-by: Cursor"`, `"(aider)"`, `"Co-authored-by: devin-ai-integration"`, `"Co-authored-by: gemini-code-assist"`, `"Co-authored-by: google-labs-jules"`; each is run as `<query> committer-date:<first day>..<last day>` against the commit search API and the `total_count` is recorded. Updated 2026-12-07.
+Queries, one per agent and calendar month: `"Co-authored-by: Claude"`, `"Co-authored-by: Copilot"`, `"Co-authored-by: Codex"`, `"Co-authored-by: Cursor"`, `"(aider)"`, `"Co-authored-by: devin-ai-integration"`, `"Co-authored-by: gemini-code-assist"`, `"Co-authored-by: google-labs-jules"`; each is run as `<query> committer-date:<first day>..<last day>` against the commit search API and the `total_count` is recorded. Updated 2026-12-14.
 <!-- trends:end -->
 
 The full month-by-month table, the query strings, the methodology and the weekly-split calibration of the latest month are in [`docs/trends.md`](docs/trends.md); the raw numbers are in [`docs/trends.json`](docs/trends.json).

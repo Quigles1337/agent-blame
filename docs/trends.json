@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T08:02:24.098Z",
+  "generatedAt": "2026-12-14T08:00:10.773Z",
   "source": "https://api.github.com/search/commits",
   "months": [
     "2025-06",
@@ -68,109 +68,109 @@
     "claude": [
       {
         "month": "2025-06",
-        "count": 222484,
+        "count": 251936,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-07",
-        "count": 449848,
+        "count": 443807,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-08",
-        "count": 486794,
+        "count": 522901,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-09",
-        "count": 506214,
+        "count": 518887,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-10",
-        "count": 850102,
+        "count": 741824,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-11",
-        "count": 963377,
+        "count": 947086,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-12",
-        "count": 1397217,
+        "count": 1446090,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-01",
-        "count": 3185849,
+        "count": 2694322,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-02",
-        "count": 3967019,
+        "count": 4160479,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-03",
-        "count": 4063662,
+        "count": 6776656,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-04",
-        "count": 6581273,
+        "count": 7546442,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-05",
-        "count": 5503392,
+        "count": 8078871,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-06",
-        "count": 7682857,
+        "count": 6635963,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-07",
-        "count": 13102432,
+        "count": 9441696,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-08",
-        "count": 9083752,
+        "count": 7457254,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-09",
-        "count": 7780686,
+        "count": 13440565,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-10",
-        "count": 18358356,
+        "count": 14555354,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-11",
-        "count": 25858703,
+        "count": 17043371,
         "incomplete": true,
         "attempts": 1
       }
@@ -178,109 +178,109 @@
     "copilot": [
       {
         "month": "2025-06",
-        "count": 43599,
+        "count": 44257,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-07",
-        "count": 60440,
+        "count": 58121,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-08",
-        "count": 63523,
+        "count": 67217,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-09",
-        "count": 75584,
+        "count": 75513,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-10",
-        "count": 110652,
+        "count": 111646,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-11",
-        "count": 125084,
+        "count": 127004,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-12",
-        "count": 115601,
+        "count": 108343,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-01",
-        "count": 125336,
+        "count": 121089,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-02",
-        "count": 195712,
+        "count": 226285,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-03",
-        "count": 435725,
+        "count": 381722,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-04",
-        "count": 723051,
+        "count": 741251,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-05",
-        "count": 591662,
+        "count": 492386,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-06",
-        "count": 247363,
+        "count": 321569,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-07",
-        "count": 316012,
+        "count": 307644,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-08",
-        "count": 295053,
+        "count": 296531,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-09",
-        "count": 297764,
+        "count": 370875,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-10",
-        "count": 453316,
+        "count": 477859,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-11",
-        "count": 797679,
+        "count": 796391,
         "incomplete": true,
         "attempts": 1
       }
@@ -288,109 +288,109 @@
     "codex": [
       {
         "month": "2025-06",
-        "count": 16,
+        "count": 12,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-07",
-        "count": 34,
+        "count": 35,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-08",
-        "count": 43,
+        "count": 45,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-09",
-        "count": 1554,
+        "count": 1565,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-10",
-        "count": 4286,
+        "count": 4276,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-11",
-        "count": 997,
+        "count": 1221,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-12",
         "count": 916,
-        "incomplete": false,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-01",
-        "count": 3832,
+        "count": 3710,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-02",
-        "count": 33901,
+        "count": 34234,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-03",
-        "count": 84686,
+        "count": 69737,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-04",
-        "count": 55643,
+        "count": 85287,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-05",
-        "count": 61645,
+        "count": 79438,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-06",
-        "count": 133644,
+        "count": 160947,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-07",
-        "count": 88104,
+        "count": 111154,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-08",
-        "count": 99040,
+        "count": 107244,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-09",
-        "count": 121856,
+        "count": 133226,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-10",
-        "count": 276670,
+        "count": 214962,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-11",
-        "count": 354037,
+        "count": 281019,
         "incomplete": true,
         "attempts": 1
       }
@@ -398,109 +398,109 @@
     "cursor": [
       {
         "month": "2025-06",
-        "count": 8941,
+        "count": 10790,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-07",
-        "count": 13586,
+        "count": 13816,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-08",
-        "count": 13900,
+        "count": 14074,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-09",
-        "count": 8088,
+        "count": 8973,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-10",
-        "count": 8927,
+        "count": 9703,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-11",
-        "count": 8464,
+        "count": 7040,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-12",
-        "count": 9224,
+        "count": 9388,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-01",
-        "count": 28990,
+        "count": 28683,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-02",
-        "count": 522845,
+        "count": 300239,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-03",
-        "count": 23208,
+        "count": 18378,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-04",
-        "count": 24391,
+        "count": 23089,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-05",
-        "count": 960397,
+        "count": 899089,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-06",
-        "count": 1069929,
+        "count": 513253,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-07",
-        "count": 1283809,
+        "count": 1512889,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-08",
-        "count": 1317698,
+        "count": 1260449,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-09",
-        "count": 996683,
+        "count": 619749,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-10",
-        "count": 757930,
+        "count": 884369,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-11",
-        "count": 611264,
+        "count": 550345,
         "incomplete": true,
         "attempts": 1
       }
@@ -508,109 +508,109 @@
     "aider": [
       {
         "month": "2025-06",
-        "count": 6218,
-        "incomplete": false,
+        "count": 6220,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-07",
-        "count": 15410,
-        "incomplete": false,
+        "count": 15273,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-08",
-        "count": 17097,
+        "count": 17172,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2025-09",
-        "count": 13326,
+        "count": 13429,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2025-10",
-        "count": 14010,
+        "count": 14048,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2025-11",
-        "count": 17249,
+        "count": 17231,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2025-12",
-        "count": 12727,
+        "count": 12604,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-01",
-        "count": 11942,
+        "count": 11185,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-02",
-        "count": 12921,
+        "count": 12194,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-03",
-        "count": 20327,
+        "count": 20316,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-04",
-        "count": 24301,
+        "count": 24310,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-05",
-        "count": 29229,
+        "count": 29157,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-06",
-        "count": 24211,
+        "count": 23979,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-07",
-        "count": 27979,
+        "count": 27938,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-08",
-        "count": 29398,
+        "count": 29206,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-09",
-        "count": 33349,
+        "count": 33237,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-10",
-        "count": 44393,
+        "count": 44222,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-11",
-        "count": 51426,
+        "count": 51751,
         "incomplete": false,
         "attempts": 1
       }
@@ -624,7 +624,7 @@
       },
       {
         "month": "2025-07",
-        "count": 710,
+        "count": 711,
         "incomplete": true,
         "attempts": 1
       },
@@ -637,13 +637,13 @@
       {
         "month": "2025-09",
         "count": 126,
-        "incomplete": false,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-10",
         "count": 108,
-        "incomplete": false,
+        "incomplete": true,
         "attempts": 1
       },
       {
@@ -655,72 +655,72 @@
       {
         "month": "2025-12",
         "count": 106,
-        "incomplete": false,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-01",
         "count": 124,
-        "incomplete": false,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-02",
-        "count": 2565,
+        "count": 2614,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-03",
-        "count": 3148,
+        "count": 2875,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-04",
-        "count": 2796,
+        "count": 2925,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-05",
-        "count": 1088,
+        "count": 1102,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-06",
-        "count": 668,
+        "count": 653,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-07",
-        "count": 992,
+        "count": 1036,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-08",
-        "count": 880,
+        "count": 876,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-09",
-        "count": 1260,
+        "count": 1091,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-10",
-        "count": 1368,
+        "count": 1890,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-11",
-        "count": 1969,
+        "count": 1976,
         "incomplete": true,
         "attempts": 1
       }
@@ -728,109 +728,109 @@
     "gemini": [
       {
         "month": "2025-06",
-        "count": 5359,
-        "incomplete": false,
+        "count": 5288,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-07",
-        "count": 18073,
-        "incomplete": false,
+        "count": 17939,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-08",
-        "count": 32425,
+        "count": 32886,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2025-09",
-        "count": 30788,
+        "count": 30490,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-10",
-        "count": 33864,
-        "incomplete": false,
+        "count": 34100,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-11",
-        "count": 32289,
-        "incomplete": false,
+        "count": 32620,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-12",
-        "count": 31873,
+        "count": 30124,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-01",
-        "count": 27958,
-        "incomplete": false,
+        "count": 27500,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-02",
-        "count": 25452,
+        "count": 25861,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-03",
-        "count": 28590,
-        "incomplete": false,
+        "count": 28991,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-04",
-        "count": 21073,
+        "count": 20934,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-05",
-        "count": 19876,
+        "count": 20535,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-06",
-        "count": 11448,
-        "incomplete": false,
+        "count": 11685,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-07",
-        "count": 6048,
+        "count": 6200,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-08",
-        "count": 1561,
+        "count": 1628,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-09",
-        "count": 1141,
+        "count": 1175,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-10",
-        "count": 1033,
+        "count": 1174,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-11",
-        "count": 2575,
+        "count": 2750,
         "incomplete": false,
         "attempts": 1
       }
@@ -838,110 +838,110 @@
     "jules": [
       {
         "month": "2025-06",
-        "count": 3181,
-        "incomplete": false,
+        "count": 3183,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-07",
-        "count": 2449,
-        "incomplete": false,
+        "count": 2467,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-08",
-        "count": 2678,
-        "incomplete": false,
+        "count": 2664,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-09",
-        "count": 3095,
-        "incomplete": false,
+        "count": 3085,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2025-10",
-        "count": 3405,
-        "incomplete": true,
+        "count": 3466,
+        "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2025-11",
-        "count": 2834,
-        "incomplete": true,
+        "count": 2822,
+        "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2025-12",
-        "count": 5894,
+        "count": 5899,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-01",
-        "count": 13212,
+        "count": 13222,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-02",
-        "count": 24926,
+        "count": 24903,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-03",
-        "count": 28478,
+        "count": 28340,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-04",
-        "count": 27362,
+        "count": 27198,
         "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-05",
-        "count": 25954,
-        "incomplete": false,
+        "count": 25240,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-06",
-        "count": 22459,
+        "count": 22971,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-07",
-        "count": 21521,
-        "incomplete": false,
+        "count": 21187,
+        "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-08",
-        "count": 21983,
+        "count": 21981,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-09",
-        "count": 24241,
-        "incomplete": true,
+        "count": 24791,
+        "incomplete": false,
         "attempts": 1
       },
       {
         "month": "2026-10",
-        "count": 23989,
+        "count": 22992,
         "incomplete": true,
         "attempts": 1
       },
       {
         "month": "2026-11",
-        "count": 6648,
-        "incomplete": true,
+        "count": 6594,
+        "incomplete": false,
         "attempts": 1
       }
     ]
@@ -952,56 +952,47 @@
       {
         "id": "claude",
         "label": "Claude Code",
-        "monthly": 25858703,
+        "monthly": 17043371,
         "monthlyIncomplete": true,
-        "weeklySum": 41490982,
+        "weeklySum": 42727735,
         "weeks": 5,
         "weeksIncomplete": 5
       },
       {
         "id": "copilot",
         "label": "GitHub Copilot",
-        "monthly": 797679,
+        "monthly": 796391,
         "monthlyIncomplete": true,
-        "weeklySum": 993518,
+        "weeklySum": 1039990,
         "weeks": 5,
         "weeksIncomplete": 5
       },
       {
         "id": "codex",
         "label": "OpenAI Codex",
-        "monthly": 354037,
+        "monthly": 281019,
         "monthlyIncomplete": true,
-        "weeklySum": 353918,
+        "weeklySum": 375547,
         "weeks": 5,
         "weeksIncomplete": 5
       },
       {
         "id": "cursor",
         "label": "Cursor",
-        "monthly": 611264,
+        "monthly": 550345,
         "monthlyIncomplete": true,
-        "weeklySum": 841511,
+        "weeklySum": 896108,
         "weeks": 5,
         "weeksIncomplete": 5
       },
       {
         "id": "devin",
         "label": "Devin",
-        "monthly": 1969,
+        "monthly": 1976,
         "monthlyIncomplete": true,
-        "weeklySum": 1981,
+        "weeklySum": 1907,
         "weeks": 5,
         "weeksIncomplete": 5
-      },
-      {
-        "id": "jules",
-        "label": "Jules",
-        "monthly": 6648,
-        "monthlyIncomplete": true,
-        "weeklySum": 6593,
-        "weeks": 5,
-        "weeksIncomplete": 1
       }
     ]
   },
@@ -1023,10 +1014,10 @@
     ]
   },
   "stats": {
-    "requests": 175,
+    "requests": 170,
     "retries": 1,
     "secondaryLimits": 1,
     "paceMs": 40000,
-    "durationSeconds": 6966
+    "durationSeconds": 6766
   }
 }
